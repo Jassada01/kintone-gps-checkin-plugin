@@ -2,6 +2,7 @@ import i18next from "i18next";
 import { en } from "./lang/en";
 import { ja } from "./lang/ja";
 import { zh } from "./lang/zh";
+import { th } from "./lang/th";
 
 i18next.init({
   lng: kintone.getLoginUser().language,
@@ -9,7 +10,8 @@ i18next.init({
   resources: {
     ja: { translation: ja },
     en: { translation: en },
-    zh: { translation: zh }
+    zh: { translation: zh },
+    th: { translation: th }
   }
 });
 

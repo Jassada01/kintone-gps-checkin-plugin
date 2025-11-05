@@ -1,6 +1,7 @@
 import * as esbuild from "esbuild";
 import { parseArgs } from "node:util";
 import serveModePlugin from "./plugins/serve-mode-plugin.mjs";
+import copyHtmlPlugin from "./plugins/copy-html-plugin.mjs";
 
 const {
   values: { mode }
@@ -35,7 +36,7 @@ const context = await esbuild.context({
   minify: mode === "production",
   legalComments: mode === "production" ? "eof" : "none",
   outdir: "dist",
-  plugins: [serveModePlugin]
+  plugins: [serveModePlugin, copyHtmlPlugin]
 });
 
 const runServeMode = async () => {

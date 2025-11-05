@@ -3,12 +3,12 @@
   "manifest_version": 1,
   "version": "1.0.0",
   "name": {
-    "ja": "XXXX",
-    "en": "XXXX"
+    "ja": "GPS Checkin",
+    "en": "GPS Checkin"
   },
   "description": {
-    "ja": "XXXX",
-    "en": "XXXX"
+    "ja": "GPS位置情報を使用したチェックインプラグイン",
+    "en": "GPS-based check-in plugin"
   },
   "icon": "src/image/icon.png",
   "homepage_url": {
@@ -16,17 +16,17 @@
     "en": "https://www.kintone.com/en-us/"
   },
   "desktop": {
-    "js": ["https://127.0.0.1:9000/appPage/desktop/desktop.js"],
-    "css": ["https://127.0.0.1:9000/appPage/desktop/desktop.css"]
+    "js": ["dist/appPage/desktop/desktop.js"],
+    "css": ["dist/appPage/desktop/desktop.css"]
   },
   "mobile": {
-    "js": ["https://127.0.0.1:9000/appPage/mobile/mobile.js"],
-    "css": ["https://127.0.0.1:9000/appPage/mobile/mobile.css"]
+    "js": ["dist/appPage/mobile/mobile.js"],
+    "css": ["dist/appPage/mobile/mobile.css"]
   },
   "config": {
     "html": "src/configPage/config.html",
-    "js": ["https://127.0.0.1:9000/configPage/config.js"],
-    "css": ["https://127.0.0.1:9000/configPage/config.css"],
+    "js": ["dist/configPage/config.js"],
+    "css": ["dist/configPage/config.css"],
     "required_params": []
   }
 }

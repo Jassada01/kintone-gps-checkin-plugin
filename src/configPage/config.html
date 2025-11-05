@@ -1,3 +1,42 @@
 <!doctype html>
-<div id="plugin-config-root"></div>
+<div id="plugin-config-root">
+  <h2 id="config-title"></h2>
+
+  <div class="form-group">
+    <h3 id="gps-settings-title"></h3>
+    <div class="gps-field-selector">
+      <div class="field-selector-item">
+        <label id="latitude-label"></label>
+        <select id="latitude-field-select" class="field-select"></select>
+      </div>
+      <div class="field-selector-item">
+        <label id="longitude-label"></label>
+        <select id="longitude-field-select" class="field-select"></select>
+      </div>
+    </div>
+
+    <div class="gps-trigger-selector">
+      <label id="gps-trigger-label" class="trigger-label"></label>
+      <div class="radio-group">
+        <label class="radio-option">
+          <input type="radio" name="gps-trigger" value="onCreate" id="trigger-on-create" checked>
+          <span id="trigger-on-create-label"></span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="gps-trigger" value="onButton" id="trigger-on-button">
+          <span id="trigger-on-button-label"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="google-maps-guide">
+      <h3 id="google-maps-title"></h3>
+      <p id="google-maps-description"></p>
+      <div class="formula-box">
+        <code id="google-maps-formula"></code>
+      </div>
+      <p id="google-maps-note"></p>
+    </div>
+  </div>
+</div>
 <div id="plugin-config-footer"></div>
